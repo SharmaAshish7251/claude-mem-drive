@@ -1548,6 +1548,22 @@ var init_SettingsDefaultsManager = __esm({
         // Snapshot cadence in hours
         CLAUDE_MEM_BACKUP_RETAIN_COUNT: "7",
         // Keep the N most-recent snapshots
+        // Optional per-user Google Drive storage (backup + multi-device sync). Off by default.
+        CLAUDE_MEM_GDRIVE_ENABLED: "false",
+        CLAUDE_MEM_GDRIVE_MODE: "both",
+        // 'both' | 'sync' | 'backup' | 'off'
+        CLAUDE_MEM_GDRIVE_CLIENT_ID: "",
+        // Optional user override for Google OAuth Client ID
+        CLAUDE_MEM_GDRIVE_CLIENT_SECRET: "",
+        // Optional OAuth Client Secret (file/env only)
+        CLAUDE_MEM_GDRIVE_REFRESH_TOKEN: "",
+        // Per-user OAuth refresh token (file/env only)
+        CLAUDE_MEM_GDRIVE_ACCOUNT_EMAIL: "",
+        // Connected Google account email
+        CLAUDE_MEM_GDRIVE_FOLDER_ID: "",
+        // User's claude-mem Drive root folder ID
+        CLAUDE_MEM_GDRIVE_SYNC_INTERVAL_SEC: "60",
+        // Remote op-log poll cadence in seconds (15-3600)
         CLAUDE_MEM_TELEGRAM_ENABLED: "true",
         CLAUDE_MEM_TELEGRAM_BOT_TOKEN: "",
         CLAUDE_MEM_TELEGRAM_CHAT_ID: "",

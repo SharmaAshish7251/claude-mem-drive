@@ -85,3 +85,4 @@ coverage/
 # Downloaded data, embeddings and local reports from the search eval.
 /scripts/eval/.cache/
 /scripts/eval/results/
+google-drive.json
